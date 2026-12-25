@@ -1,7 +1,7 @@
 ![HabiebAnugrahH](img/github-header-banner.png)
 
 <div data-importer="stats" align="center">
-<img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3b21yNWp3eW1kbDdhbGEwbGhjenM4Y3A3enpjenBvYXNua2gyampycyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/TySLMrrPzYnhF8OAhG/giphy.gif">
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcWEyb3NkeHdiZmtzbmJxOG5wdThidjZldTB4cDk0MG1zazEyaHBreCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/su2MUVi7oilLgO71V0/giphy.gif">
 </div>
 
 ### Hi, I'm Habieb Anugrah Heryza 👋
@@ -12,6 +12,7 @@ Informatics Engineering student and beginner freelance web developer. I like tur
 - 🌱 Sharpening my skills in Laravel, Tailwind, and full stack development
 - 💼 Taking on beginner freelance web projects on the side
 - 💬 Ask me about HTML, CSS, JS, PHP, or Laravel
+- 🌐 Check out my portfolio at [habiebanugrah.my.id](https://habiebanugrah.my.id)
 - 📫 Reach me through Instagram or LinkedIn below
 
 <br>
@@ -66,4 +67,5 @@ Informatics Engineering student and beginner freelance web developer. I like tur
 
 ### Connect With Me
 
+<a href="https://habiebanugrah.my.id"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white"></a>
 <a href="https://instagram.com/habib_ah13"><img src="https://img.shields.io/badge/instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a> <a href="https://linkedin.com/in/habieb-anugrah-heryza"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
